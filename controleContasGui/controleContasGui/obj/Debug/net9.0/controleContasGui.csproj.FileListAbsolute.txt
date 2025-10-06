@@ -1,0 +1,14 @@
+C:\Users\ericc\source\repos\controleContasGui\controleContasGui\obj\Debug\net9.0\controleContasGui.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ericc\source\repos\controleContasGui\controleContasGui\obj\Debug\net9.0\controleContasGui.AssemblyInfoInputs.cache
+C:\Users\ericc\source\repos\controleContasGui\controleContasGui\obj\Debug\net9.0\controleContasGui.AssemblyInfo.cs
+C:\Users\ericc\source\repos\controleContasGui\controleContasGui\obj\Debug\net9.0\controleContasGui.csproj.CoreCompileInputs.cache
+C:\Users\ericc\source\repos\controleContasGui\controleContasGui\bin\Debug\net9.0\controleContasGui.exe
+C:\Users\ericc\source\repos\controleContasGui\controleContasGui\bin\Debug\net9.0\controleContasGui.deps.json
+C:\Users\ericc\source\repos\controleContasGui\controleContasGui\bin\Debug\net9.0\controleContasGui.runtimeconfig.json
+C:\Users\ericc\source\repos\controleContasGui\controleContasGui\bin\Debug\net9.0\controleContasGui.dll
+C:\Users\ericc\source\repos\controleContasGui\controleContasGui\bin\Debug\net9.0\controleContasGui.pdb
+C:\Users\ericc\source\repos\controleContasGui\controleContasGui\obj\Debug\net9.0\controleContasGui.dll
+C:\Users\ericc\source\repos\controleContasGui\controleContasGui\obj\Debug\net9.0\refint\controleContasGui.dll
+C:\Users\ericc\source\repos\controleContasGui\controleContasGui\obj\Debug\net9.0\controleContasGui.pdb
+C:\Users\ericc\source\repos\controleContasGui\controleContasGui\obj\Debug\net9.0\controleContasGui.genruntimeconfig.cache
+C:\Users\ericc\source\repos\controleContasGui\controleContasGui\obj\Debug\net9.0\ref\controleContasGui.dll
